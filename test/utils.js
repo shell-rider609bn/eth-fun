@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import { toHex } from "../src/utils.mjs";
+import { toHex } from "../src/utils.js";
 
 test("to hex string", t => {
   t.is(toHex(1), "0x1");

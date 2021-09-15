@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import { blockNumber, getBlockByNumber } from "../src/index.mjs";
+import { blockNumber, getBlockByNumber } from "../src/index.js";
 
 test("getting a block full of transactions", async t => {
   const options = {

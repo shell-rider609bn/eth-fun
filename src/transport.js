@@ -1,6 +1,6 @@
 //@format
 import fetch from "cross-fetch";
-import { RPCError } from "./errors.mjs";
+import { RPCError } from "./errors.js";
 
 export async function send(options, body) {
   let headers = Object.assign({}, { "Content-Type": "application/json" });
