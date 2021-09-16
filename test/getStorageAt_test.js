@@ -1,8 +1,8 @@
 // @format
 import test from "ava";
 
-import { toHex } from "../src/utils.mjs";
-import { bodyFactory, getStorageAt } from "../src/getStorageAt.mjs";
+import { toHex } from "../src/utils.js";
+import { bodyFactory, getStorageAt } from "../src/getStorageAt.js";
 
 const addr = "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984";
 

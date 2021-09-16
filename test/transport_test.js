@@ -3,7 +3,7 @@ import test from "ava";
 import quibble from "quibble";
 import fetchMock from "fetch-mock";
 
-import { send } from "../src/transport.mjs";
+import { send } from "../src/transport.js";
 
 test.after.always(t => {
 	quibble.reset();
@@ -20,7 +20,7 @@ test.serial("if extra headers are sent in request", async t => {
   fetchMock.post(options, { body: { result: true }, status: 200 });
   const sandbox = fetchMock.sandbox();
   await quibble.esm("cross-fetch", undefined, sandbox);
-  const mockSend = (await import("../src/transport.mjs")).send;
+  const mockSend = (await import("../src/transport.js")).send;
 
   t.true(await mockSend(options, body));
   const [_, call] = sandbox.lastCall();
@@ -42,8 +42,8 @@ test.serial("if RPCError is thrown on a 403 error from the node", async t => {
   fetchMock.post(options, { body: "invalid host specified", status: 403 });
   const sandbox = fetchMock.sandbox();
   await quibble.esm("cross-fetch", undefined, sandbox);
-  const mockSend = (await import("../src/transport.mjs")).send;
-  const RPCError = (await import("../src/errors.mjs")).RPCError;
+  const mockSend = (await import("../src/transport.js")).send;
+  const RPCError = (await import("../src/errors.js")).RPCError;
 
   await t.throwsAsync(async () => await mockSend(options, body), {
     instanceOf: RPCError

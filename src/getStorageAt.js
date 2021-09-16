@@ -1,9 +1,9 @@
 // @format
 import fetch from "cross-fetch";
 
-import { send } from "./transport.mjs";
-import constants from "./constants.mjs";
-import { toHex } from "./utils.mjs";
+import { send } from "./transport.js";
+import constants from "./constants.js";
+import { toHex } from "./utils.js";
 
 const { id, jsonrpc } = constants;
 

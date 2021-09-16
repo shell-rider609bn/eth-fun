@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import { allFunctions, compile } from "../src/index.mjs";
+import { allFunctions, compile } from "../src/index.js";
 
 test("if allFunctions compiles Solidity code", t => {
   const code =

@@ -11,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 let content = readFileSync("./readme.md").toString();
 content = content.replace(
   new RegExp("eth-fun", "g"),
-  `file://${path.resolve(__dirname, "../src/index.mjs")}`
+  `file://${path.resolve(__dirname, "../src/index.js")}`
 );
 const blocks = matchBlocks("js", content);
 

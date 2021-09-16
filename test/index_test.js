@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import {errors, call, encodeCallSignature, decodeCallOutput} from "../src/index.mjs";
+import {errors, call, encodeCallSignature, decodeCallOutput} from "../src/index.js";
 
 test("importing errors", t => {
   t.truthy(errors.RPCError);

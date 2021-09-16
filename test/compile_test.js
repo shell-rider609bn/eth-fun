@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import { compile } from "../src/index.mjs";
+import { compile } from "../src/index.js";
 
 test("if compile can assembly a JSON file from a valid solidity code", t => {
   const code =

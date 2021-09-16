@@ -1,7 +1,7 @@
 // @format
 import test from "ava";
 
-import { call, encodeCallSignature, decodeCallOutput } from "../src/call.mjs";
+import { call, encodeCallSignature, decodeCallOutput } from "../src/call.js";
 
 test("if encoding a eth call works", t => {
   const selector = "baz(uint32,bool)";

@@ -1,8 +1,8 @@
 // @format
 import abi from "web3-eth-abi";
 
-import { send } from "./transport.mjs";
-import constants from "./constants.mjs";
+import { send } from "./transport.js";
+import constants from "./constants.js";
 
 const { id, jsonrpc } = constants;
 
